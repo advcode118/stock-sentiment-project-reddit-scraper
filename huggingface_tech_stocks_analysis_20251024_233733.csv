@@ -1,0 +1,6 @@
+stock_symbol,recommendation,combined_confidence,sources_count,reddit_sentiment,reddit_confidence,reddit_posts,news_sentiment,news_confidence,news_articles,analysis_timestamp
+AAPL,HOLD,0.0,0,neutral,0.0,38,neutral,0.0,0,2025-10-24T23:36:38.584133
+MSFT,HOLD,0.0,0,neutral,0.0,44,neutral,0.0,0,2025-10-24T23:36:51.031616
+GOOGL,HOLD,0.0,0,neutral,0.0,42,neutral,0.0,0,2025-10-24T23:37:03.730561
+AMZN,HOLD,0.0,0,neutral,0.0,44,neutral,0.0,0,2025-10-24T23:37:18.065001
+NVDA,HOLD,0.0,0,neutral,0.0,44,neutral,0.0,0,2025-10-24T23:37:31.993136

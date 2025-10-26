@@ -1,0 +1,19 @@
+//@version=5
+indicator("Stock Sentiment Signals", overlay=true)
+
+// List of symbols to monitor
+symbols = array.from(", .join(symbols), ")
+
+// Check if current symbol is in our list
+is_monitored = array.includes(symbols, syminfo.ticker)
+
+// Plot background color when symbol is monitored
+bgcolor(is_monitored ? color.new(color.blue, 90) : na, title="Monitored Symbol")
+
+// Add labels for buy signals
+if is_monitored
+    label.new(bar_index, high, "SENTIMENT SIGNAL", 
+              color=color.green, 
+              textcolor=color.white, 
+              style=label.style_label_down,
+              size=size.small)

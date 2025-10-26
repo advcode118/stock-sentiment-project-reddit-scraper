@@ -1,0 +1,92 @@
+[
+  {
+    "symbol": "META",
+    "action": "BUY",
+    "allocation": "1.0%",
+    "confidence": "88.5%",
+    "timeframe": "41 days",
+    "date": "2025-10-25 16:52:25",
+    "message": "BUY META - 1.0% allocation, 88.5% confidence"
+  },
+  {
+    "symbol": "META",
+    "action": "BUY",
+    "allocation": "1.0%",
+    "confidence": "87.7%",
+    "timeframe": "41 days",
+    "date": "2025-10-25 16:52:34",
+    "message": "BUY META - 1.0% allocation, 87.7% confidence"
+  },
+  {
+    "symbol": "AMD",
+    "action": "BUY",
+    "allocation": "1.0%",
+    "confidence": "89.5%",
+    "timeframe": "83 days",
+    "date": "2025-10-25 16:52:36",
+    "message": "BUY AMD - 1.0% allocation, 89.5% confidence"
+  },
+  {
+    "symbol": "NVDA",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "80.9%",
+    "timeframe": "39 days",
+    "date": "2025-10-25 16:52:43",
+    "message": "BUY NVDA - 0.5% allocation, 80.9% confidence"
+  },
+  {
+    "symbol": "MSFT",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "88.5%",
+    "timeframe": "41 days",
+    "date": "2025-10-25 16:52:45",
+    "message": "BUY MSFT - 0.5% allocation, 88.5% confidence"
+  },
+  {
+    "symbol": "INTC",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "94.5%",
+    "timeframe": "86 days",
+    "date": "2025-10-25 16:52:48",
+    "message": "BUY INTC - 0.5% allocation, 94.5% confidence"
+  },
+  {
+    "symbol": "PYPL",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "84.7%",
+    "timeframe": "80 days",
+    "date": "2025-10-25 16:52:59",
+    "message": "BUY PYPL - 0.5% allocation, 84.7% confidence"
+  },
+  {
+    "symbol": "WMT",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "91.6%",
+    "timeframe": "42 days",
+    "date": "2025-10-25 16:53:16",
+    "message": "BUY WMT - 0.5% allocation, 91.6% confidence"
+  },
+  {
+    "symbol": "AMZN",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "87.5%",
+    "timeframe": "41 days",
+    "date": "2025-10-25 16:53:25",
+    "message": "BUY AMZN - 0.5% allocation, 87.5% confidence"
+  },
+  {
+    "symbol": "NOK",
+    "action": "BUY",
+    "allocation": "0.5%",
+    "confidence": "78.1%",
+    "timeframe": "38 days",
+    "date": "2025-10-25 16:53:38",
+    "message": "BUY NOK - 0.5% allocation, 78.1% confidence"
+  }
+]

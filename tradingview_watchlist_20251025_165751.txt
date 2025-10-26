@@ -1,0 +1,10 @@
+Symbol,Action,Allocation,Confidence,Timeframe
+META,BUY,1%,85%,30
+AMD,BUY,1%,85%,30
+NVDA,BUY,1%,85%,30
+MSFT,BUY,1%,85%,30
+INTC,BUY,1%,85%,30
+PYPL,BUY,1%,85%,30
+WMT,BUY,1%,85%,30
+AMZN,BUY,1%,85%,30
+NOK,BUY,1%,85%,30

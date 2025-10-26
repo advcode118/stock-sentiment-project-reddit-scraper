@@ -1,0 +1,30 @@
+=== TRADINGVIEW QUICK SETUP ===
+
+1. SYMBOLS TO ADD TO WATCHLIST:
+   Copy these symbols and add them to your TradingView watchlist:
+
+   META
+   AMD
+   NVDA
+   MSFT
+   INTC
+   PYPL
+   WMT
+   AMZN
+   NOK
+
+2. TOTAL SYMBOLS: 9
+3. CSV SOURCE: trading_signals_20251025_165341.csv
+4. GENERATED: 2025-10-25 17:01:13
+
+=== HOW TO USE ===
+1. Go to TradingView.com
+2. Create a new watchlist
+3. Add the symbols above
+4. Set up alerts for each symbol
+5. Use paper trading to test your signals
+
+=== ALERT SETTINGS SUGGESTED ===
+- Condition: Price crosses above/below moving average
+- Timeframe: 1D or 4H
+- Message: Include symbol and action
